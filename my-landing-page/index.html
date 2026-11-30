@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Codefest 2027 — a design and technology event in Lagos.">
+  <title>Codefest 2027 — Event Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Codefest home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>CODEFEST</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#speakers">Speakers</a>
+      </div>
+      <a class="nav-ticket" href="#tickets">Get tickets <span aria-hidden="true">↗</span></a>
+    </nav>
+
+    <main id="top">
+      <section class="hero" id="about">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Lagos, Nigeria · 2027</p>
+          <h1>Ideas move<br><em>the world.</em></h1>
+          <p class="hero-description">Three days of conversations, ideas, and meaningful connections shaping the future of design and technology.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#tickets">Reserve your seat <span aria-hidden="true">↗</span></a>
+            <a class="text-button" href="#schedule">View schedule <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <aside class="featured-card" aria-label="Featured event">
+          <div class="featured-top">
+            <span>Next up</span>
+            <span class="status-dot">Live countdown</span>
+          </div>
+          <div class="featured-body">
+            <p class="featured-label">Opening keynote</p>
+            <h2>The Future<br>Starts Here</h2>
+          </div>
+          <div class="countdown" data-event-date="2027-02-14T09:00:00+01:00" aria-live="polite">
+            <div><strong data-days>00</strong><span>Days</span></div>
+            <div><strong data-hours>00</strong><span>Hours</span></div>
+            <div><strong data-minutes>00</strong><span>Minutes</span></div>
+            <div><strong data-seconds>00</strong><span>Seconds</span></div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="event-strip" aria-label="Event information">
+        <div class="event-detail">
+          <span class="detail-icon" aria-hidden="true">◇</span>
+          <div><small>Date</small><strong>14–16 Feb, 2027</strong></div>
+        </div>
+        <div class="event-detail">
+          <span class="detail-icon pin-icon" aria-hidden="true">⌖</span>
+          <div><small>Location</small><strong>Landmark Centre, Lagos</strong></div>
+        </div>
+        <div class="event-detail">
+          <span class="detail-icon" aria-hidden="true">◷</span>
+          <div><small>Time</small><strong>9:00 AM — 6:00 PM</strong></div>
+        </div>
+      </section>
+
+      <section class="schedule-section" id="schedule">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> What’s next</p>
+            <h2>Event schedule</h2>
+          </div>
+          <p>Mark the moments that matter. Three experiences, one unforgettable week.</p>
+        </div>
+
+        <div class="event-grid">
+          <article class="event-card">
+            <div class="card-number">01</div>
+            <div class="card-content">
+              <p class="card-date">FEB 14 · 09:00</p>
+              <h3>Opening and Keynote</h3>
+              <p>The big ideas setting the tone for three days of possibility.</p>
+            </div>
+            <div class="mini-countdown countdown" data-event-date="2027-02-14T09:00:00+01:00">
+              <div><strong data-days>00</strong><span>Days</span></div>
+              <div><strong data-hours>00</strong><span>Hrs</span></div>
+              <div><strong data-minutes>00</strong><span>Min</span></div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="card-number">02</div>
+            <div class="card-content">
+              <p class="card-date">FEB 15 · 11:30</p>
+              <h3>Hands on sessions</h3>
+              <p>Get hands-on experience with the latest tools and techniques.</p>
+            </div>
+            <div class="mini-countdown countdown" data-event-date="2027-02-15T11:30:00+01:00">
+              <div><strong data-days>00</strong><span>Days</span></div>
+              <div><strong data-hours>00</strong><span>Hrs</span></div>
+              <div><strong data-minutes>00</strong><span>Min</span></div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="card-number">03</div>
+            <div class="card-content">
+              <p class="card-date">FEB 16 · 17:00</p>
+              <h3>Pitching, Highlights and Closing</h3>
+              <p>Present your ideas, showcase your work, and wrap up the event.</p>
+            </div>
+            <div class="mini-countdown countdown" data-event-date="2027-02-16T17:00:00+01:00">
+              <div><strong data-days>00</strong><span>Days</span></div>
+              <div><strong data-hours>00</strong><span>Hrs</span></div>
+              <div><strong data-minutes>00</strong><span>Min</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="ticket-section" id="tickets">
+        <p class="eyebrow"><span></span> Join us</p>
+        <h2>Be part of this experience.</h2>
+        <a class="primary-button" href="mailto:tickets@codefest.events?subject=Codefest%202027%20Tickets">Get your ticket <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top"><span class="brand-mark">C</span><span>CODEFEST</span></a>
+      <p>© 2027 Codefest Events</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
