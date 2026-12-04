@@ -45,3 +45,14 @@ navLinks.forEach((link) => {
     menuToggle.setAttribute("aria-label", "Open menu");
   });
 });
+
+const ticketForm = document.querySelector("#ticket-form");
+
+ticketForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const name = new FormData(ticketForm).get("name").trim();
+  document.querySelector("#ticket-confirmation").textContent =
+    `Thanks, ${name}! Your ticket request has been received.`;
+  ticketForm.reset();
+});

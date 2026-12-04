@@ -130,7 +130,23 @@
       <section class="ticket-section" id="tickets">
         <p class="eyebrow"><span></span> Join us</p>
         <h2>Be part of this experience.</h2>
-        <a class="primary-button" href="mailto:tickets@codefest.events?subject=Codefest%202027%20Tickets">Get your ticket <span aria-hidden="true">↗</span></a>
+        <a class="primary-button" href="#ticket-form">Get your ticket <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section class="registration-section" aria-labelledby="registration-heading">
+        <div>
+          <p class="eyebrow"><span></span> Save your spot</p>
+          <h2 id="registration-heading">Join Codefest 2027.</h2>
+          <p class="registration-description">Leave your details and we’ll be in touch with your ticket information.</p>
+        </div>
+        <form class="ticket-form" id="ticket-form">
+          <label for="ticket-name">Full name</label>
+          <input id="ticket-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+          <label for="ticket-email">Email address</label>
+          <input id="ticket-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <button class="primary-button" type="submit">Request my ticket <span aria-hidden="true">↗</span></button>
+          <p class="ticket-confirmation" id="ticket-confirmation" role="status" aria-live="polite"></p>
+        </form>
       </section>
     </main>
 
@@ -140,6 +156,6 @@
     </footer>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
